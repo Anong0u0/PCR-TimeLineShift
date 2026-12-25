@@ -24,3 +24,8 @@
 
 本專案為 Vibe Coding 產物。
 建議後續維護或修改亦使用 Vibe Coding。
+
+## 授權
+
+- 程式碼：[MIT](LICENSE)
+- `model/` 內的 OCR 模型與字典：來自 PaddleOCR，採 [Apache License 2.0](model/LICENSE)，詳見[來源說明](model/README.md)
